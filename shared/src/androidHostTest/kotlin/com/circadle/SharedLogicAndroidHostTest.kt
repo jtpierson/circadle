@@ -1,9 +1,9 @@
-package com.example.circadle
+package com.circadle
 
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
-class SharedCommonTest {
+class SharedLogicAndroidHostTest {
 
     @Test
     fun example() {

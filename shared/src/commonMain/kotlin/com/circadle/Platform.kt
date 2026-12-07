@@ -1,4 +1,4 @@
-package com.example.circadle
+package com.circadle
 
 interface Platform {
     val name: String

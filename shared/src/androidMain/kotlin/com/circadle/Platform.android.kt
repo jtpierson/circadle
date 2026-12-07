@@ -1,4 +1,4 @@
-package com.example.circadle
+package com.circadle
 
 import android.os.Build
 

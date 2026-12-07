@@ -19,7 +19,7 @@ kotlin {
         binaries.executable()
     }
     android {
-        namespace = "com.example.circadle.shared"
+        namespace = "com.circadle.shared"
         compileSdk {
             version = release(libs.versions.android.compileSdk.get().toInt()) {
                 minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
